@@ -1,0 +1,97 @@
+Ali :کاربر
+: امتیاز های قبلی
+  Inception: 5
+  The Matrix: 5
+  The Dark Knight: 4
+  Titanic: 2
+
+:پیشنهاد های فیلم 
+  1. Interstellar
+     :امتیاز پیشنهاد   0.62
+     :ژانر Adventure، Drama، SciFi
+  2. Se7en
+     :امتیاز پیشنهاد  0.61
+     :ژانر Crime، Mystery، Thriller
+  3. The Notebook
+     :امتیاز پیشنهاد  0.50
+     :ژانر Drama، Romance
+=======================================================
+
+=======================================================
+Sara :کاربر
+:امتیاز های قبلی 
+  Titanic: 5
+  The Notebook: 5
+  Up: 4
+  Inception: 2
+
+:پیشنهاد های فیلم 
+  1. Interstellar
+     :امتیاز پیشنهاد  0.64
+     :ژانر Adventure، Drama، SciFi
+  2. Toy Story
+     :امتیاز پیشنهاد  0.59
+     :ژانر Adventure، Animation، Comedy
+  3. The Matrix
+     :امتیاز پیشنهاد  0.47
+     :ژانر Action، SciFi
+=======================================================
+
+=======================================================
+Reza :کاربر
+:امتیاز های قبلی 
+  Inception: 4
+  Interstellar: 5
+  The Matrix: 4
+  Se7en: 4
+
+: پیشنهاد های فیلم
+  1. The Dark Knight
+     :امتیاز پیشنهاد  0.69
+     :ژانر Action، Crime، Thriller
+  2. Up
+     :امتیاز پیشنهاد  0.67
+     :ژانر Adventure، Animation، Drama
+  3. The Notebook
+     :امتیاز پیشنهاد  0.62
+     :ژانر Drama، Romance
+=======================================================
+
+=======================================================
+Mina :کاربر
+:امتیاز های قبلی 
+  Toy Story: 5
+  Up: 5
+  The Hangover: 3
+  Interstellar: 4
+
+:پیشنهاد های فیلم 
+  1. Titanic
+     :امتیاز پیشنهاد  0.64
+     :ژانر Drama، Romance
+  2. The Notebook
+     :امتیاز پیشنهاد  0.64
+     :ژانر Drama، Romance
+  3. The Dark Knight
+     :امتیاز پیشنهاد  0.50
+     :ژانر Action، Crime، Thriller
+=======================================================
+
+=======================================================
+Nima :کاربر
+:امتیاز های قبلی 
+  The Dark Knight: 5
+  Se7en: 5
+  Inception: 4
+  The Hangover: 2
+
+:پیشنهاد های فیلم 
+  1. The Matrix
+     :امتیاز پیشنهاد  0.64
+     :ژانر Action، SciFi
+  2. Interstellar
+     :امتیاز پیشنهاد  0.52
+     :ژانر Adventure، Drama، SciFi
+  3. The Notebook
+     :امتیاز پیشنهاد  0.50
+     :ژانر Drama، Romance
